@@ -1,0 +1,1 @@
+<?php session_start();$user="أسامة";$pass="123";$username=trim($_POST['username']??'');$password=$_POST['password']??'';if($username===$user&&$password===$pass){$_SESSION['login']=true;$_SESSION['username']=$user;header("Location: dashboard.php");exit();}header("Location: index.php?error=1");exit();?>
